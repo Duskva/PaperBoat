@@ -2,7 +2,7 @@
 
 **在自己的设备上处理 PDF、Office 文档和图片。** 纸舟提供 17 个中文工具，下载后可以断网使用，无需注册。文件在本机转换。选择保存到网盘或分享给其他应用时，文件会交给所选服务。
 
-[下载 1.4.0](https://github.com/Duskva/PaperBoat/releases/tag/v1.4.0) · [试用样例](https://github.com/Duskva/PaperBoat/releases/download/v1.4.0/PaperBoat-1.4.0-Samples.zip) · [反馈问题](https://github.com/Duskva/PaperBoat/issues)
+[下载 v1.4](https://github.com/Duskva/PaperBoat/releases/tag/v1.4.0) · [试用样例](https://github.com/Duskva/PaperBoat/releases/download/v1.4.0/PaperBoat-1.4.0-Samples.zip) · [反馈问题](https://github.com/Duskva/PaperBoat/issues)
 
 ## 选择适合你的版本
 
@@ -10,9 +10,18 @@
 | --- | --- | --- |
 | Windows、Mac 等电脑 | [免安装版 HTML](https://github.com/Duskva/PaperBoat/releases/download/v1.4.0/PaperBoat-1.4.0-Offline.html) | 下载到本机，用新版 Chrome 或 Safari 打开 |
 | 安卓手机、平板 | [安卓标准版 APK](https://github.com/Duskva/PaperBoat/releases/download/v1.4.0/PaperBoat-1.4.0-Android.apk) | 适用 Android 8.0 及以上，需要较新的系统 WebView |
+| 安卓手机、平板 | [安卓增强版 APK](https://github.com/Duskva/PaperBoat/releases/download/v1.4.0/PaperBoat-1.4.0-Android-Enhanced.apk) | 约 105 MB，额外提供实验性的 Office 排版引擎，建议内存 6 GB 以上 |
 | Mac | [Mac 通用版 ZIP](https://github.com/Duskva/PaperBoat/releases/download/v1.4.0/PaperBoat-1.4.0-Mac.zip) | 解压后打开纸舟，支持 macOS 13 及以上的 Apple 芯片与 Intel 机型 |
 
 Mac 应用采用本地签名，未经 Apple 公证。若系统提示无法验证，请保留安全设置，打开包内的免安装版。各下载文件可用 [SHA-256 校验清单](https://github.com/Duskva/PaperBoat/releases/download/v1.4.0/SHA256SUMS.txt) 核对。
+
+## 如何使用安卓增强版
+
+标准版和增强版都支持书签分章和表格转 Excel。遇到 Word、Excel、PPT 转 PDF 时图表或分页不理想，可以试试增强版。**两版会相互覆盖**，切换前请保存当前任务的结果。
+
+打开 Office 文档后，在「转换引擎」中选择「增强 · 实验」。每次新建任务默认使用轻量模式。增强排版需要较新的系统 WebView 支持 WebAssembly JSPI 与共享内存。设备能力或内存不足时仅提供轻量模式。增强引擎已用桌面 Chrome 离线验证，尚未在支持该能力的安卓真机上验证。
+
+增强版内置 [LibreOffice WebAssembly 组件](https://github.com/eze-paz/libreoffice-wasm/tree/v0.2.0)。组件许可、声明及对应源码链接随 APK 提供，见 `assets/engine/SOURCES.txt`、`LICENSE` 和同目录下的 `licenses`。
 
 ## 把一本 PDF 拆成章节
 
