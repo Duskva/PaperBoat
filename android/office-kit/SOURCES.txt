@@ -1,0 +1,21 @@
+纸舟 · 可选演示文稿排版组件 | Optional presentation renderer
+
+LibreOffice is a registered trademark of The Document Foundation. This project
+is not affiliated with or endorsed by The Document Foundation.
+
+The cooperative runtime and conversion wrapper in coop.js and engine.html
+are adapted from Ezequiel de Paz's libreoffice-wasm v0.2.0 under the MIT
+license (LICENSE). This copy restricts requests to the bundled resources,
+uses a fixed local input and PDF output, and accepts no arbitrary commands.
+https://github.com/eze-paz/libreoffice-wasm/tree/v0.2.0
+
+The four unmodified binary assets (soffice.js, soffice.wasm, soffice.data
+and soffice.data.js.metadata) are from the following release.
+https://github.com/eze-paz/libreoffice-wasm/releases/tag/v0.2.0
+
+LibreOffice and its dependencies are covered by separate licenses. Read
+licenses/LibreOffice-LICENSE.txt and licenses/LibreOffice-NOTICE.txt.
+The corresponding source, patches and build instructions are available at
+https://github.com/LibreOffice/core/tree/7528c0d406012e10c6ce34c3f24bf277302ec695
+https://github.com/eze-paz/libreoffice-wasm/tree/v0.2.0/build
+https://github.com/eze-paz/libreoffice-wasm/blob/v0.2.0/README.md

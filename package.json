@@ -1,0 +1,38 @@
+{
+  "name": "paperboat-offline",
+  "version": "1.4.1",
+  "private": true,
+  "description": "纸舟 · 安卓与 macOS 离线文件转换工具",
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.mjs",
+    "build:mac-assets": "node build.mjs && node macos/icon.mjs",
+    "test": "node --test test/release-meta.test.mjs test/core.test.mjs test/office-recovery.test.mjs test/scan.test.mjs test/page-plan.test.mjs test/organize.test.mjs test/chapters.test.mjs test/table-detect.test.mjs test/table-xlsx.test.mjs && node build.mjs && node build.mjs --probe --quick && node test/engine.mjs && node test/ui.mjs && node test/pdf-text.mjs && node test/search-layer.mjs && node test/version13.mjs",
+    "test:webkit": "node test/engine.mjs --webkit && node test/ui.mjs --webkit && node test/pdf-text.mjs --webkit && node test/search-layer.mjs --webkit && node test/version13.mjs --webkit",
+    "test:v14": "python test/samples14.py && node test/chapters-browser.mjs && node test/chapters-browser.mjs --webkit && node test/version14.mjs && node test/version14.mjs --webkit && python test/check14.py"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "1.0.13",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1"
+  },
+  "dependencies": {
+    "@jsquash/webp": "1.5.0",
+    "@tesseract.js-data/chi_sim": "1.0.0",
+    "@tesseract.js-data/eng": "1.0.0",
+    "fast-xml-parser": "5.12.1",
+    "fflate": "0.8.4",
+    "libheif-js": "1.23.7",
+    "lucide": "1.96.0",
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "6.5.438",
+    "pptxgenjs": "4.0.1",
+    "reamkit": "1.40.1",
+    "tesseract.js": "6.0.1"
+  },
+  "overrides": {
+    "pptxgenjs": {
+      "image-size": "2.4.0"
+    }
+  }
+}

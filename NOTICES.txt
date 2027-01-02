@@ -1,0 +1,31 @@
+纸舟文件转换 1.4.1
+纸舟自有代码按 MIT 许可发布。第三方组件沿用各自的许可，相关版权和商标归原权利人所有。
+
+文档转换使用 ReamKit 1.40.1、PDF.js 6.5.438、pdf-lib 1.17.1 和 PptxGenJS 4.0.1。
+PDF.js 兼容构建含 core-js 3.51.0。XML 解析使用 fast-xml-parser 5.12.1 和 @nodable/entities 3.1.0。
+压缩包使用 fflate 0.8.4。JSZip 3.10.2 采用 MIT 许可，内含 pako 的 zlib 移植代码。
+
+离线识别使用 Tesseract.js 6.0.1、Tesseract.js Core 6.1.2 与 Tesseract OCR。
+中英文识别模型来自 tessdata 4.0.0_best_int（Apache 2.0）。
+识别线程内含 ieee754 1.2.1（BSD-3-Clause）、base64-js 1.5.1、buffer 6.0.3 和 is-url 1.2.4（MIT）。
+上述预构建组件的补充声明见应用内的开源许可及随附的 bundled-licenses.txt。
+This software is based in part on the work of the Independent JPEG Group.
+https://github.com/naptha/tesseract.js/tree/v6.0.1
+https://github.com/naptha/tesseract.js-core/tree/v6.1.2
+https://github.com/naptha/tessdata
+
+中文字形来自 Google Fonts 的 Noto Sans SC 字体，由 SIL Open Font License 1.1 授权。
+https://github.com/google/fonts/tree/main/ofl/notosanssc
+
+HEIF 兼容解码用独立加载的 libheif-js 1.23.7（LGPL-3.0），未改动其编解码器。
+https://github.com/catdad-experiments/libheif-js
+https://github.com/strukturag/libheif
+可以按许可证获取、替换和调试此模块。使用源码中锁定的构建依赖，将替代模块放在
+node_modules/libheif-js/libheif-wasm/libheif-bundle.js，再运行 node build.mjs。
+解码库对应源码及替换说明见同版本的第三方材料包或源码包。
+
+WebP 兼容编码使用 @jsquash/webp 1.5.0 与 libwebp。
+https://github.com/jamsinclair/jSquash
+https://chromium.googlesource.com/webm/libwebp
+
+图标使用 Lucide 1.96.0（ISC），部分源自 Feather（MIT）。软件与上述项目及办公套件厂商不存在隶属或背书关系。

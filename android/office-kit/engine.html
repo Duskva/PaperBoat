@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="
+  default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none';
+  script-src 'unsafe-eval' https://appassets.androidplatform.net/engine/coop.js https://appassets.androidplatform.net/engine/bin/soffice.js;
+  connect-src https://appassets.androidplatform.net/engine/bin/soffice.js https://appassets.androidplatform.net/engine/bin/soffice.wasm https://appassets.androidplatform.net/engine/bin/soffice.data https://appassets.androidplatform.net/engine/bin/soffice.data.js.metadata;
+  frame-src 'self'; worker-src 'none'; style-src 'unsafe-inline'; img-src data: blob:;">
+<meta name="referrer" content="no-referrer">
+<title>纸舟 · 本机文档排版</title>
+</head>
+<body>
+<canvas id="qtcanvas" hidden></canvas>
+<script src="coop.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+纸舟 1.4.1  |  第三方组件和 HEIF 库替换说明
+
+纸舟自有代码的 MIT 许可证见 LICENSE。组件许可汇总见 LICENSES.txt，预打包组件的额外许可见 bundled-licenses.txt。独立 HEIF 解码库使用 libheif-js 1.23.7。
+本包提供原模块 libheif-bundle.js、相关上游源码和构建脚本。允许按相应许可对库进行修改、替换、重新链接和调试。
+可依照以下版本内的构建说明和脚本生成兼容的 libheif-bundle.js。
+
+libde265 1.0.15
+https://github.com/strukturag/libde265/tree/v1.0.15
+libheif 1.23.7
+https://github.com/strukturag/libheif/tree/v1.23.7
+libheif-emscripten 1.23.7
+https://github.com/catdad-experiments/libheif-emscripten/tree/v1.23.7
+libheif-js 1.23.7
+https://github.com/catdad-experiments/libheif-js/tree/58e826020e6d52021d9351427a4c037cbc554212
+
+免安装版替换方法
+1. 解压本包，保留原始 libheif-bundle.js 与 replace-heif.py 在同一目录。
+2. 将自建的兼容模块另存为 new-bundle.js，将纸舟的单文件网页复制到同一目录。
+3. 用 Python 3.11 或更新版本运行下面的命令。输出请指定尚不存在的文件。
+python replace-heif.py PaperBoat-1.4.1-Offline.html new-bundle.js modified.html
+4. 用新版浏览器打开 modified.html，选择 HEIC 图片测试。支持原生读取 HEIC 的浏览器可能直接使用系统解码。
+
+安卓包的 assets/pkg/heif.bin 是相同的 gzip 模块。提取后执行以下命令。
+python replace-heif.py heif.bin new-bundle.js modified.bin
+把输出用作原包路径下的新 heif.bin，重新打包、对齐并用自己的签名进行测试。
+Mac 应用使用 Contents/Resources/PaperBoat.html，按免安装版方法生成替换文件后，将它放回本地副本并重新签名测试。
+修改文件会使原包签名或校验值失效。请保留未修改的下载文件。
